@@ -26,7 +26,7 @@ The network is trained with a combination of motion loss and spatial smoothness 
 Post-Processing:
 PCA-based smoothing and a sliding window mechanism are applied for full-video stabilization.
 
-#### Technologies
+### Technologies
 
 Python, PyTorch, OpenCV, NumPy
 
