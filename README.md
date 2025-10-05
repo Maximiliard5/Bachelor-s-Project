@@ -28,8 +28,8 @@ PCA-based smoothing and a sliding window mechanism are applied for full-video st
 
 ### Technologies
 
-Python, PyTorch, OpenCV, NumPy
+- Python, PyTorch, OpenCV, NumPy
 
-RAFT Optical Flow, PCAFlow, ResNet-101 Segmentation
+- RAFT Optical Flow, PCAFlow, ResNet-101 Segmentation
 
-Matplotlib, Adam Optimizer, Affine Transformations
+- Matplotlib, Adam Optimizer, Affine Transformations
